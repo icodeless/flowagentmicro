@@ -8,7 +8,7 @@ Connects Google Antigravity to **FlowAgent Micro** for local UHF RFID developmen
    ```bash
    agy plugin install https://github.com/icodeless/flowagentmicro.git
    ```
-2. **Start FlowAgent Micro** locally on `http://localhost:5000`.
+2. **Download and start FlowAgent Micro** locally on `http://localhost:5000` — see [Releases](https://github.com/icodeless/flowagentmicro/releases/latest) (Windows x64 `.zip`, Linux x64 `.tar.gz`).
 3. **Try a prompt in Antigravity:**
    - *"Check FlowAgent Micro health and list connected RFID readers."*
    - *"Configure the virtual RFID reader, run a scenario, and read recent tags."*
