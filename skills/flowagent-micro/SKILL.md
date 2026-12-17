@@ -16,7 +16,7 @@ In `src/basemicro_src/build.py`:
 
 ## Local HTTP API (`http://localhost:5000`) & MCP Tools
 
-Prefer the bundled `flowagent-micro` MCP tools (`flowagent_micro_health`, `flowagent_micro_list_devices`, `flowagent_micro_probe_readers`, `flowagent_micro_use_reader`, `flowagent_micro_start_inventory`, `flowagent_micro_stop_inventory`, `flowagent_micro_get_tags`, `flowagent_micro_get_virtual_reader`, `flowagent_micro_configure_virtual_reader`, `flowagent_micro_list_virtual_scenarios`, `flowagent_micro_run_virtual_scenario`, `flowagent_micro_encode_barcode`, `flowagent_micro_led_locate`, `flowagent_micro_led_locate_cancel`) when available.
+Prefer the bundled `flowagent-micro` MCP tools (`flowagent_micro_health`, `flowagent_micro_list_devices`, `flowagent_micro_probe_readers`, `flowagent_micro_use_reader`, `flowagent_micro_start_inventory`, `flowagent_micro_stop_inventory`, `flowagent_micro_get_tags`, `flowagent_micro_get_virtual_reader`, `flowagent_micro_config_virtual_reader`, `flowagent_micro_list_virtual_scenarios`, `flowagent_micro_run_virtual_scenario`, `flowagent_micro_encode_barcode`, `flowagent_micro_led_locate`, `flowagent_micro_led_locate_cancel`) when available.
 
 Loopback requests do not require `X-API-Key` when `ApiKey` in `appsettings.json` is the default `FAMICRO-CHANGE-ME`; otherwise pass header `X-API-Key: <key>` (or set `FLOWAGENT_MICRO_API_KEY`).
 

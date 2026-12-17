@@ -157,7 +157,7 @@ const TOOLS = [
       apiRequest("GET", `/api/devices/${encodeURIComponent(deviceKey)}/virtual`),
   },
   {
-    name: "flowagent_micro_configure_virtual_reader",
+    name: "flowagent_micro_config_virtual_reader",
     description: "Apply virtual reader configuration (stop inventory first if CONFIG_LOCKED).",
     inputSchema: {
       type: "object",
