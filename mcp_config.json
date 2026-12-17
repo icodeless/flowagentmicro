@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rfidreaderapi": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/server.mjs"
+      ],
+      "env": {
+        "FLOWAGENT_MICRO_URL": "http://localhost:5000",
+        "FLOWAGENT_MICRO_API_KEY": ""
+      }
+    }
+  }
+}

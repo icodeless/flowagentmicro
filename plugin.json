@@ -1,0 +1,14 @@
+{
+  "name": "flowagent-micro",
+  "displayName": "FlowAgent Micro",
+  "version": "1.0.0",
+  "author": "icodeless",
+  "repository": "https://github.com/icodeless/flowagentmicro",
+  "description": "Local UHF RFID edge agent integration for 1 physical reader and 1 virtual reader without cloud dependencies.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Build and start FlowAgent Micro locally",
+    "Configure the virtual RFID reader and run a tag inventory",
+    "Check connected RFID reader status and read recent tags"
+  ]
+}
