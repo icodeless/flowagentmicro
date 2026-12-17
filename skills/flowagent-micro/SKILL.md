@@ -7,13 +7,6 @@ description: Build, launch, and interact with FlowAgent Micro (1 physical RFID r
 
 FlowAgent Micro is the free, local-only RFID edge agent supporting **1 physical reader** and **1 virtual reader** with no FlowSphere/cloud integration.
 
-## Build Parameters (`build.py`)
-
-In `src/basemicro_src/build.py`:
-- `--feature-family micro` (default): Builds `FlowAgentMicro` (`FlowAgentMicro.exe` on Windows) into `bin/micro/<Configuration>/net10.0/<rid>/publish/`.
-- `--feature-family licensed`: Builds licensed `FlowAgent` into `bin/licensed/<Configuration>/net10.0/<rid>/publish/`.
-- `--target windows` or `--target linux` (with optional `--arch x64|arm64`).
-
 ## Local HTTP API (`http://localhost:5000`) & MCP Tools
 
 Prefer the bundled `flowagent-micro` MCP tools (`flowagent_micro_health`, `flowagent_micro_list_devices`, `flowagent_micro_probe_readers`, `flowagent_micro_use_reader`, `flowagent_micro_start_inventory`, `flowagent_micro_stop_inventory`, `flowagent_micro_get_tags`, `flowagent_micro_get_virtual_reader`, `flowagent_micro_config_virtual_reader`, `flowagent_micro_list_virtual_scenarios`, `flowagent_micro_run_virtual_scenario`, `flowagent_micro_encode_barcode`, `flowagent_micro_led_locate`, `flowagent_micro_led_locate_cancel`) when available.
